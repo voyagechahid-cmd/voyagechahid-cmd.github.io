@@ -14,3 +14,4 @@ for i, a in enumerate(ARTICLES):
 urls = ["/"] + ["/" + a["slug"] + "/" for a in ARTICLES] + ["/about/"]
 open(OUT + "/sitemap.xml", "w").write("<?xml version='1.0' encoding='UTF-8'?><urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>" + "".join("<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (SITE + u, DAY) for u in urls) + "</urlset>")
 open(OUT + "/robots.txt", "w").write("User-agent: *\nAllow: /\nSitemap: " + SITE + "/sitemap.xml\n")
+shutil.copytree("static", OUT, dirs_exist_ok=True)
