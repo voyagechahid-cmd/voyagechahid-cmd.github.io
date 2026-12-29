@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "17 7 * * *"
 permissions:
   contents: read
   pages: write
@@ -21,3 +23,6 @@ jobs:
         with:
           path: dist
       - uses: actions/deploy-pages@v4
+      - name: Tell Bing about new articles
+        if: github.event_name != 'push'
+        run: sleep 20 && python3 posts.py ping
