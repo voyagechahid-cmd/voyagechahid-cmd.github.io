@@ -1,3 +1,4 @@
+import posts
 import shutil
 from images import images
 from pages import *
