@@ -18,6 +18,11 @@ jobs:
       name: github-pages
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: photos
+          key: photos-${{ hashFiles('extra/*.json') }}
+          restore-keys: photos-
       - run: python3 build.py
       - uses: actions/upload-pages-artifact@v3
         with:
