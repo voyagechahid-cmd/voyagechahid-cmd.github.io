@@ -1,0 +1,37 @@
+def art(slug, title, card, desc, kw, tag, img, alt, intro, sections, faq, w=1200, h=800):
+    return dict(slug=slug, title=title, card=card, desc=desc, keywords=kw, tag=tag, img=img, w=w, h=h, alt=alt, imgtitle=alt,
+                intro=intro, sections=sections, faq=faq)
+
+
+ROAD = [
+art("tizi-n-tichka-pass-drive", "Driving the Tizi n'Tichka Pass: Bends, Stops and Timing", "Over the Atlas",
+    "What the N9 over the Tizi n'Tichka is like to drive, how long it really takes, where to stop, and when snow can close it.",
+    "tizi n'tichka pass, n9 marrakech ouarzazate, atlas mountain road", "Mountain", "/img/pass.svg",
+    "Approximate height profile of the N9 from Marrakech to Ouarzazate, peaking at the Tizi n'Tichka",
+    "The N9 climbs from the plain at Marrakech to more than 2,200 metres, then drops into a different country. It is the best part of the drive south, if you give it time.",
+    [("feel", "What the road is like", "<p>It is paved all the way, with long strings of bends and some extra lanes for overtaking. Lorries are slow on the climb. Wait for a clear straight instead of following a local driver around a blind corner.</p><p>Allow about two and a quarter hours from Marrakech to the top, and around four to Ouarzazate, before any long stops.</p>"),
+     ("stops", "Where to pause", "<p>Pull over only at proper lay-bys and cafes, because the verge often drops away. Taddert is the usual coffee stop on the north side. The summit has a sign, stalls and a cold wind.</p><p>South of the pass, a side road leads to the old Glaoui palace at Telouet. From there, a slower road follows the Ounila valley to <a href=\"{M}/blog/ait-ben-haddou-kasbah-guide\" title=\"Ait Ben Haddou guide\">Ait Ben Haddou</a>.</p>"),
+     ("snow", "Snow and closures", "<p>Snow is possible from November to March. Closures usually last from a few hours to about a day, until the ploughs get through. Ask your hotel or the gendarmes at Taddert before you climb, and keep a spare night in your plan.</p>")],
+    [("How high is the pass?", "The summit sign says 2,260 metres. A GPS reading gives about 2,205 metres."),
+     ("Can a small hire car manage it?", "Yes, in dry weather. The surface is good and no four-wheel drive is needed.")]),
+art("morocco-speed-limits-checkpoints", "Morocco Speed Limits and Police Checkpoints Explained", "Slow at the sign",
+    "General speed limits in Morocco, how a gendarme checkpoint works, and what to do if you are stopped or fined.",
+    "morocco speed limits, police checkpoint morocco, driving rules morocco", "Rules", "/img/limits.svg",
+    "Three speed limit signs showing 60, 100 and 120 kilometres an hour",
+    "Most visitors who are fined in Morocco are caught in the same place: just after a village sign, still doing the speed of the open road.",
+    [("limits", "The three numbers", "<p>The general limits for cars are 60 km/h in towns, 100 km/h outside them and 120 km/h on motorways. Posted signs come first, and many villages are signed at 40.</p><p>Mobile radars often sit near town entrances. Brake before the sign, not after it.</p>"),
+     ("checkpoint", "At a checkpoint", "<p>Slow down, dip your headlights and stop at the stop sign if there is one. Wait to be waved on. Most of the time an officer will nod you through.</p><p>Keep your licence, passport and the car's papers within reach. Say hello, take off your sunglasses and answer simply.</p>"),
+     ("fine", "If you are fined", "<p>Ask for the official receipt, which every real fine comes with. Paying quickly usually costs less. Ignore text messages that ask you to pay a fine through a link, since the road safety agency has warned about that scam.</p><p>If you would rather not deal with any of this, compare <a href=\"{M}/blog/renting-a-car-vs-private-driver-morocco\" title=\"Hire car or private driver\">hiring a car with using a driver</a>.</p>")],
+    [("Which side do they drive on?", "The right. On older roundabouts, watch what others do and be ready to give way."),
+     ("Is my licence valid?", "Visitors can normally drive on a valid foreign licence. Check whether your hire company also wants an international permit.")]),
+art("how-far-to-drive-in-a-day-morocco", "How Far Can You Drive in a Day in Morocco?", "Plan by hours",
+    "Why kilometres mislead on Moroccan roads, a simple way to work out a day's drive, and how to arrive before dark.",
+    "driving distances morocco, marrakech to merzouga by car, morocco road trip planning", "Planning", "/img/day.svg",
+    "Road sign reading five hours at the wheel, home before dark",
+    "Two hundred kilometres can take two hours or four. The map does not tell you which, so plan by hours instead.",
+    [("rule", "The five-hour rule", "<p>Five hours at the wheel is a full day once you add lunch, photographs, a visit and fuel. Six is tiring. Beyond that you are only moving, not travelling.</p><p>On main roads in the south, 60 to 65 km/h is a realistic average. In the mountains, count on 45 to 50.</p>"),
+     ("dark", "Be parked before sunset", "<p>After dark you share the road with unlit bicycles, carts, animals and people walking home. Aim to arrive an hour before sunset, which in December means about 16:15 in the south.</p><p>Morocco has been on GMT all year since September 2026, so sunset is earlier by the clock than older guides say.</p>"),
+     ("split", "Splitting the long one", "<p>Marrakech to Merzouga is about 560 km and nine hours of pure driving. Break it in the Dades or Todra valleys, where there are plenty of places to sleep. The <a href=\"{M}/blog/todra-gorge-dades-valley-guide\" title=\"Todra and Dades guide\">Todra and Dades guide</a> helps you pick between them.</p><p>Use the <a href=\"/#planner\" title=\"Drive planner\">planner on the home page</a> to test your own stages.</p>")],
+    [("Can I reach Merzouga from Marrakech in one day?", "It is possible, but you would drive all day and miss everything on the way. Two days is far better."),
+     ("Are map app times accurate?", "They are often optimistic in the mountains. Add about a fifth.")]),
+]
