@@ -1,4 +1,5 @@
 import posts
+import enrich
 import shutil
 from images import images
 from pages import *
